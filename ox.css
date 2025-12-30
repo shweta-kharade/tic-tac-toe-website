@@ -1,0 +1,94 @@
+*{
+    padding:0px;
+    margin:0px;
+}
+body{
+    text-align: center;
+    background-color:rgb(5, 70, 74) ;
+    color:rgb(213, 248, 210)
+    
+}
+h1{
+    margin-top:50px;
+    margin-bottom: 10px;
+    font-size: 50px;
+}
+
+.game{
+    display:flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.container{
+    display:flex;
+    width:400px;
+    height:400px;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: center;
+    
+    align-items: center;
+     
+    
+
+     
+}
+
+.box{
+    width:100px;
+    height:100px;
+    margin:5px; 
+    background-color: burlywood;
+    font-size: 30px;
+    color:black;
+    border-radius: 7px;
+
+}
+.newGame{
+    margin-top: 30px;
+    width:100px;
+    height: 50px;
+    border:1px solid black;
+    border-radius: 5px;
+    background-color: black;
+    color:white;
+
+    
+}
+.reset{
+    margin-top: 15px;
+    width:100px;
+    height: 50px;
+    border:1px solid rgb(196, 157, 51);
+    border-radius: 6px;
+    background-color: rgb(196, 157, 51);
+    color:black;
+  
+    font-size: 15px;
+
+
+}
+.winner{
+    margin-top: 40px;
+    font-size: 28px;
+}
+
+.message{
+    height: 30px;
+    font-size: 35px;
+    align-items: center;
+    
+
+}
+.msg-container{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom:600px;
+    margin-top: 200px;
+}
+.hide{
+    display:none
+}
